@@ -126,3 +126,7 @@ The Default page layout is sufficient
 * General Notes - Text Area (255)
   * Notes the DM might want to include about how the character fits into the story
   * Visible to the DM only
+
+
+### Related VisualForce Page
+There is no related visualforce page for this object
