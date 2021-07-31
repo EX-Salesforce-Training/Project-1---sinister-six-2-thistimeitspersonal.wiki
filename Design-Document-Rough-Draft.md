@@ -23,16 +23,37 @@ The user object will be used both for employees and for customers, utilizing the
     * [GuildMaster (HR)](#guildmaster)
 
 ### Emperor
+#### Owner and CEO of the Travellers Tavern
+
 ### Dungeon King
+#### Director of Operations for A realm
+
 ### Dungeon Lord
+#### Regional Manager
+
 ### Dungeon Master
+#### Ground-level employees, game runners
+
 ### Player
+#### The customer
+
 ### High Mage
+#### Head of IT
+
 ### Black Mage
+#### System Developer
+
 ### White Mage
+#### System Administrator
+
 ### Tradesman
+#### Head of Human Resources
+
 ### Goldsmith
+#### Accountant
+
 ### GuildMaster
+#### Recruiter
 
 ### Character (custom)
 - Character Name - Text
