@@ -10,7 +10,7 @@
 ### Purpose
 The user object will be used both for employees and for customers, utilizing the Role Hierarchy as shown below:
 
-* [Emperor (CEO)](#Emperor-(CEO))
+* [Emperor (CEO)](#emperor-(ceo))
   * Dungeon King
     * Dungeon Lord
       * Dungeon Master
