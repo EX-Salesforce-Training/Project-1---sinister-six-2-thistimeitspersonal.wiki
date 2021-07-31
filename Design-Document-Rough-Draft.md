@@ -12,19 +12,18 @@
 ![ERD image](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/blob/main/Images/TravellersTavernERD.png)
 
 # Role Hierarchy:
-see also: [User](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object))
 
-* [Emperor (CEO)](#emperor)
-  * [Dungeon King](#dungeon-king)
-    * [Dungeon Lord](#dungeon-lord)
-      * [Dungeon Master](#dungeon-master)
-        * [Player](#player)
-  * [High Mage](#high-mage)
-    * [Black Mage (Developer)](#black-mage)
-    * [White Mage (Administrator)](#white-mage)
-  * [Tradesman](#tradesman)
-    * [Goldsmith (Accountant)](#goldsmith)
-    * [GuildMaster (HR)](#guildmaster)
+* [Emperor (CEO)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#emperor)
+  * [Dungeon King](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#dungeon-king)
+    * [Dungeon Lord](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#dungeon-lord)
+      * [Dungeon Master](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#dungeon-master)
+        * [Player](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#player)
+  * [High Mage](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#high-mage)
+    * [Black Mage (Developer)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#black-mage)
+    * [White Mage (Administrator)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#white-mage)
+  * [Tradesman](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#tradesman)
+    * [Goldsmith (Accountant)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#goldsmith)
+    * [GuildMaster (HR)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#guildmaster)
 
 # User Interface
 * Page layouts
