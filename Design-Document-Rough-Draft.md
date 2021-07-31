@@ -2,21 +2,7 @@
 ### [DnDCampaign (Custom) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/DnDCampaign-(Custom-Object))
 ### [Campaign (standard) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Campaign-(Standard-Object))
 ### [User (standard)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object))
-
-### Character (custom)
-- Character Name - Text
-- Player - Lookup relationship, User standard object
-- Dead - Checkbox
-- Class - Picklist
-- Party - Lookup relationship, Party custom object
-- Race - Picklist
-- Strength - Number (2,0)
-- Intelligence - Number (2,0)
-- Dexterity - Number (2,0)
-- Constitution - Number (2,0)
-- Charisma - Number (2,0)
-- Wisdom - Number (2,0)
-- General Notes - Text Area (255)
+### [Character (custom)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Character-(Custom-Object))
 
 ### Session (custom)
 - Session Name - text
