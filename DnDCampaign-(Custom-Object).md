@@ -88,3 +88,7 @@ associated with the In-Person record type
 
 * Address - Text (40)
   * for in-person record types only, the Address of the location where the players are meetings
+
+
+### Related VisualForce Page
+There is no related visualforce page for this object
