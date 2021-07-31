@@ -8,7 +8,7 @@
 ### [Region (custom)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Region-(Custom-Object))
 
 # ERD:
-![ERD image](/Images/Travellers Tavern ERD.png)
+![ERD image](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/blob/main/Images/Travellers Tavern ERD.png)
 
 
 
