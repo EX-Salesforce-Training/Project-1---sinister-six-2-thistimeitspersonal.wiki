@@ -86,7 +86,7 @@ associated with the In-Person record type
 * URL - URL (255)
   * for online record types only, the URL of the site where the players are meeting
 
-* Address - Text (40)
+* Address - Text (80)
   * for in-person record types only, the Address of the location where the players are meetings
 
 
