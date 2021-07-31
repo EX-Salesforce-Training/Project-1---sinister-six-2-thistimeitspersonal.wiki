@@ -25,26 +25,17 @@ for when players meet in person, must all be within the same region
 
 ### Page Layouts
 - Online
-associated with the Online record type
->Identifier
-
->Campaign
-
->Dungeon Master
-
->Region
-
->Party
-
->General Notes
-
->Summary
-
->Next Session
-
->Status
-
->URL
+> associated with the Online record type
+> Identifier
+> Campaign
+> Dungeon Master
+> Region
+> Party
+> General Notes
+> Summary
+> Next Session
+> Status
+> URL
 
 - In-Person
 associated with the In-Person record type
