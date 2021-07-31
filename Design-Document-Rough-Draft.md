@@ -1,59 +1,7 @@
 # Objects:
 ### [DnDCampaign (Custom) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/DnDCampaign-(Custom-Object))
 ### [Campaign (standard) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Campaign-(Standard-Object))
-
-### User (standard)
-### Custom Field List
-- Email - Email
-- Programming Languages - Picklist, Multi-select
-
-### Purpose
-The user object will be used both for employees and for customers, utilizing the Role Hierarchy as shown below:
-
-* [Emperor (CEO)](#emperor)
-  * [Dungeon King](#dungeon-king)
-    * [Dungeon Lord](#dungeon-lord)
-      * [Dungeon Master](#dungeon-master)
-        * [Player](#player)
-  * [High Mage](#high-mage)
-    * [Black Mage (Developer)](#black-mage)
-    * [White Mage (Administrator)](#white-mage)
-  * [Tradesman](#tradesman)
-    * [Goldsmith (Accountant)](#goldsmith)
-    * [GuildMaster (HR)](#guildmaster)
-
-### Emperor
-#### Owner and CEO of the Travellers Tavern
-
-### Dungeon King
-#### Director of Operations for A realm
-
-### Dungeon Lord
-#### Regional Manager
-
-### Dungeon Master
-#### Ground-level employees, game runners
-
-### Player
-#### The customer
-
-### High Mage
-#### Head of IT
-
-### Black Mage
-#### System Developer
-
-### White Mage
-#### System Administrator
-
-### Tradesman
-#### Head of Human Resources
-
-### Goldsmith
-#### Accountant
-
-### GuildMaster
-#### Recruiter
+### [User (standard)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object))
 
 ### Character (custom)
 - Character Name - Text
