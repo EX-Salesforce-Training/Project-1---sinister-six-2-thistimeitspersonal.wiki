@@ -1,6 +1,6 @@
 ### Custom Field List
-- Email - Email
 - Programming Languages - Picklist, Multi-select
+- Available for new Games - Checkbox
 
 ### Purpose
 The user object will be used both for employees and for customers, utilizing the Role Hierarchy as shown below:
@@ -16,6 +16,10 @@ The user object will be used both for employees and for customers, utilizing the
   * [Tradesman](#tradesman)
     * [Goldsmith (Accountant)](#goldsmith)
     * [GuildMaster (HR)](#guildmaster)
+
+### Structure
+* Programming Languages - Picklist, Multi-select
+  * only for 'black mage' role
 
 ### Emperor
 #### Owner and CEO of the Travellers Tavern
