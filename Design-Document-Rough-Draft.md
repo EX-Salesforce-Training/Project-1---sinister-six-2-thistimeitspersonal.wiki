@@ -1,7 +1,10 @@
-# Objects:
+# Standard Objects:
+### [Campaign ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Campaign-(Standard-Object))
+### [User](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object))
+### [Lead](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Lead-(Standard-Object))
+### [Contact](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Contact-(Standard-Object))
+# Custom Object:
 ### [DnDCampaign (Custom) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/DnDCampaign-(Custom-Object))
-### [Campaign (standard) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Campaign-(Standard-Object))
-### [User (standard)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object))
 ### [Character (custom)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Character-(Custom-Object))
 ### [Session (custom)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Session-(Custom-Object))
 ### [Realm (custom)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Realm-(Custom-Object))
@@ -27,26 +30,83 @@
 
 # User Interface
 * Page layouts
+  * DnDCampaign
+    1. Online
+    2. In Person
 * Record Types
+
 * List Views
+  * Player queues
+    1. Should be devided up by region
+    2. additional queue for all players if 'available for online' is checked
 * Dynamic Forms
 
 # Triggers
+* region
+  * if region state not in realms state multi-select picklist return error
 
 # Process Automation
 * Workflows
 * Processes
 * Approval Proccesses
+  * new players should be sent for approval to the Dungeon King in charge of the realm
 * Flows
 * Validation rules
+  * no profanity in usernames
 
 # Sales & Service Cloud
 * Assignment rules
+  * when player first signs up create lead (web-to-lead)
 * Auto-response rules
+  * when player signs up send email
+  * when player is setup with party
+  * session date reminder
 * Escalation rules
+  * when the player signs up have dungeon lord follow through to create a contact and require payments before customer-user is made
 * Campaigns
 * Products
+  * one time fees + monthly subscription
+  * Pay per campaign
+  * pay per session
 * PriceBooks
+  * online is cheapest option
+  * each region has different price available
+
+# Experiance Cloud Site
+* Visualforce Pages
+  * Homepage
+  * player sign up
+  * player profile page
+  * party page
+  * character profile page
+  * character creation kit
+  * campaign infomation page
+* Apex controllers & extensions
+  * player sign up controller
+  * player profile controller
+  * party profile controller
+  * character creation controller
+  * character profile controller
+  * campaign information controller
+* triggers
+* additional apex code
+  * 
+* Testing requirements
+
+# Actionable Reports
+* basic reports
+  1. report on number of leads
+  2. report on number of opportunities
+  3. report on number of players
+  4. report on players by region/realm
+  5. report on DM campaign finish rate (total campaigns run / campaigns w/status 'Finished')
+
+* complex reports
+  1. what's the average lead to player throughput for the company over time
+  2. what regions have the best lead to player throughput
+  3. what pricing models have the best lead to player throughput
+  4. what regions have the best player retention
+
 
 
 
