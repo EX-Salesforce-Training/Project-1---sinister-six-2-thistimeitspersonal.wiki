@@ -13,7 +13,7 @@ The user object will be used both for employees and for customers, utilizing the
 * [Emperor (CEO)](#emperor)
   * [Dungeon King](#dungeon-king)
     * [Dungeon Lord](#dungeon-lord)
-      * [Dungeon Master(#dungeon-master)
+      * [Dungeon Master](#dungeon-master)
         * [Player](player)
   * [High Mage](#high-mage)
     * [Black Mage (Developer)](#black-mage)
