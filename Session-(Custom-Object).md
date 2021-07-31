@@ -44,3 +44,6 @@ The Default page layout is sufficient
   * A summary of all information about the session after it has concluded
 
 
+### Related VisualForce Page
+There is no related visualforce page for this object
+
