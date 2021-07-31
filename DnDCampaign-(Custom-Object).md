@@ -90,5 +90,5 @@ associated with the In-Person record type
   * for in-person record types only, the Address of the location where the players are meetings
 
 
-### Related VisualForce Page
+### Related VisualForce Pages
 There is no related visualforce page for this object
