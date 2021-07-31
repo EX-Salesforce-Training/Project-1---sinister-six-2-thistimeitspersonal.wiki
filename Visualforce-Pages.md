@@ -19,8 +19,7 @@ it will feature links to both the campaign and the other players read-only pages
 ## character profile page
 The character profile page will be a read-only version of the character creation kit, featuring all the information of the associated character
 only the player and their associated players from a shared party may view this page
-layout will be based on a dungeons and dragons fifth edition character sheet
-![CharacterProfilePage](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/blob/main/Images/CharacterProfilePage.png)
+layout will be based on a dungeons and dragons fifth edition character sheet (seen below character creation kit)
 
 ## character creation kit
 The character creation kit is a write-only version of the character creation kit, customer-user/players will be able to use this to create, but not edit, characters for their games.
