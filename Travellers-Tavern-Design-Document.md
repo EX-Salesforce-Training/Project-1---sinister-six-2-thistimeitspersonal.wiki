@@ -37,8 +37,10 @@
 
 * List Views
   * Player queues
-    1. Should be devided up by region
+    1. Should be divided up by region
     2. additional queue for all players if 'available for online' is checked
+  * Lead queues
+    * leads should be divided up by region
 * Dynamic Forms
 
 # Triggers
@@ -48,7 +50,7 @@
 # Process Automation
 * Workflows
 * Processes
-* Approval Proccesses
+* Approval Processes
   * new players should be sent for approval to the Dungeon King in charge of the realm
 * Flows
 * Validation rules
