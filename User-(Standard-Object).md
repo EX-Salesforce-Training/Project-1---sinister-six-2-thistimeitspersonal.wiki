@@ -90,5 +90,5 @@ Collecting payments and issuing bill reminders
 #### Recruiter
 
 
-### Related VisualForce Page
+### Related VisualForce Pages
 There is no related visualforce page for this object
