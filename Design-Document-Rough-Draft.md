@@ -1,6 +1,6 @@
 # Objects:
 ## DnDCampaign (custom)
-- Identifier - Auto Number, DnDCampaign-{0000}, start at 1
+- DnDCampaign Number - Auto Number, DnDCampaign-{0000}, start at 1
 - Campaign - Lookup Relationship, Campaign standard object
 - Dungeon Master - Lookup Relationship, User standard object
 - Region - Lookup Relationship, Region custom object
@@ -12,6 +12,84 @@
 - URL - URL (255)
 - Address - Text (40)
 
+### Purpose
+The DnDCampaign custom object holds records that pertain to exactly one "Campaign" or story composed of one of more "sessions", A Campaign may have many sessions, with some taking years to complete and others taking only a single hours long session. 
+Due to the confusing similarity to the standard object "Campaign" which is also used in the data structure this standard object uses the prefix DnD to distinguish it
+
+### Record types
+- Online
+for when players meet or play on a website or service that facilitates games
+
+- In-Person
+for when players meet in person, must all be within the same region
+
+### Page Layouts
+- Online
+associated with the Online record type
+>Identifier
+>Campaign
+>Dungeon Master
+>Region
+>Party
+>General Notes
+>Summary
+>Next Session
+>Status
+>URL
+
+- In-Person
+associated with the In-Person record type
+>Identifier
+>Campaign
+>Dungeon Master
+>Region
+>Party
+>General Notes
+>Summary
+>Next Session
+>Status
+>Address
+
+
+
+### Structure
+- DnDCampaign Number - Auto Number, DnDCampaign-{00000}, start at 1
+Standard record incrementing number, unique to identify the currently at play game
+
+- Campaign - Lookup Relationship, Campaign standard object
+Lookup relationship to the Standard Campaign Object, every new story module launched is turned into a campaign which have various prices and products associated with it
+
+- Dungeon Master - Lookup Relationship, User standard object
+The Dungeon Master is the one who runs the game, he or she controls every aspect of the setting and plot outside of the player-characters control including other non-player characters. When a Dungeon master is assigned to a game they have control over who can be added or removed from the game at any point in time. 
+
+- Region - Lookup Relationship, Region custom object
+The region is the part of the country where the game is played, usually a portion of or an entire state
+
+- Party - Lookup Relationship, Party custom object
+The part is the group of player-characters (PCs) that are actually in the game, a single party may have many PCs, furthermore a Party can play through multiple campaigns
+
+- General Notes - Text Area (255)
+Notes about the campaign that may be relevant, important points that may need to be either retained to easy reference
+
+- Summary - Text Area (255)
+A summary of the current situation or rundown of the previous session to refresh the DMs and Players memory
+
+- Next Session - Date/Time
+The next scheduled session, often subject to change it is important to display this prominently
+
+- Status - Picklist
+1. New - recently created and awaiting final member assignments and the first session
+2. In Progress - for when games are being played, sessions are scheduled, and payments are being issued
+3. Idle - either payments haven't been issued or the next session hasn't been scheduled
+4. Canceled - payments went into default or all players quit
+5. Finished - the game was finished successfully and the party has moved on
+
+- URL - URL (255)
+for online record types only, the URL of the site where the players are meeting
+
+- Address - Text (40)
+for in-person record types only, the Address of the location where the players are meetings
+
 ## Campaign (standard)
 -
 
@@ -20,7 +98,7 @@
 - Programming Languages - Picklist, Multi-select
 
 ## Character (custom)
-- Name - Text(30)
+- Character Name - Text
 - Player - Lookup relationship, User standard object
 - Dead - Checkbox
 - Class - Picklist
@@ -35,23 +113,23 @@
 - General Notes - Text Area (255)
 
 ## Session (custom)
+- Session Name - text
 - DnDCampaign - Master-Detail relationship
 - Number - number (3,1)
 - Scheduled - Date/Time
-- Name - text (80)
 - Status - Picklist
 - Summary - Text Area (255)
 
 ## Realm (custom)
-- Name - Text (80)
+- Realm Name - Text
 - Dungeon King - Lookup Relationship, standard user object
 - Includes States - Picklist, multi-select
 
 ## Region (custom)
+- Region Name - Text
 - City, Text(40)
 - Dungeon Lord, Lookup relationship, User Standard Object
 - Realm - Lookup relationship, Realm custom object
-- Name - Text (80)
 - State - picklist
 
 
