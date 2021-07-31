@@ -10,17 +10,17 @@
 ### Purpose
 The user object will be used both for employees and for customers, utilizing the Role Hierarchy as shown below:
 
-- Emperor
--- Dungeon King
---- Dungeon Lord
----- Dungeon Master
------ Player
--- High Mage
---- Black Mage (Developer)
---- White Mage (Administrator)
--- Tradesman
---- Goldsmith (Accountant)
---- GuildMaster (HR)
+* Emperor
+ * Dungeon King
+  * Dungeon Lord
+   * Dungeon Master
+    * Player
+ * High Mage
+  * Black Mage (Developer)
+  * White Mage (Administrator)
+ * Tradesman
+  * Goldsmith (Accountant)
+  * GuildMaster (HR)
 
 ### Character (custom)
 - Character Name - Text
