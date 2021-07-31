@@ -1,9 +1,11 @@
-# Standard Objects:
+#Travellers Tavern Design Document
+
+## Standard Objects:
 ### [Campaign ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Campaign-(Standard-Object))
 ### [User](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object))
 ### [Lead](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Lead-(Standard-Object))
 ### [Contact](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Contact-(Standard-Object))
-# Custom Objects:
+## Custom Objects:
 ### [DnDCampaign](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/DnDCampaign-(Custom-Object))
 ### [Character](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Character-(Custom-Object))
 ### [Session](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Session-(Custom-Object))
@@ -11,10 +13,10 @@
 ### [Region](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Region-(Custom-Object))
 ### [Party](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Party-(Custom-Object))
 
-# ERD:
+## ERD:
 ![ERD image](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/blob/main/Images/TravellersTavernERD.png)
 
-# Role Hierarchy:
+## Role Hierarchy:
 
 * [Emperor (CEO)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#emperor)
   * [Dungeon King](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#dungeon-king)
@@ -28,7 +30,7 @@
     * [Goldsmith (Accountant)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#goldsmith)
     * [GuildMaster (HR)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object)#guildmaster)
 
-# User Interface
+## User Interface
 * Page layouts
   * DnDCampaign
     1. Online
@@ -43,11 +45,11 @@
     * leads should be divided up by region
 * Dynamic Forms
 
-# Triggers
+## Triggers
 * region
   * if region state not in realms state multi-select picklist return error
 
-# Process Automation
+## Process Automation
 * Workflows
 * Processes
 * Approval Processes
@@ -56,7 +58,7 @@
 * Validation rules
   * no profanity in usernames
 
-# Sales & Service Cloud
+## Sales & Service Cloud
 * Assignment rules
   * when player first signs up create lead (web-to-lead)
 * Auto-response rules
@@ -74,7 +76,7 @@
   * online is cheapest option
   * each region has different price available
 
-# Experiance Cloud Site
+## Experiance Cloud Site
 * Visualforce Pages
   * Homepage
   * player sign up
@@ -95,7 +97,7 @@
   * 
 * Testing requirements
 
-# Actionable Reports
+## Actionable Reports
 * basic reports
   1. report on number of leads
   2. report on number of opportunities
