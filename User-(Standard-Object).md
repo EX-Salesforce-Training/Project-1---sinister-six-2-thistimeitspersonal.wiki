@@ -75,6 +75,17 @@ They must maintain payments in order to continue playing, as well as good behavi
 
 ### Black Mage
 #### System Developer
+  * Programming languages custom field multi select picklist options:
+    1. Python
+    2. C
+    3. C++
+    4. C#
+    5. Java
+    6. Javascript
+    7. Apex
+    8. Visualforce
+    9. HTML
+    10. Ruby
 
 ### White Mage
 #### System Administrator
