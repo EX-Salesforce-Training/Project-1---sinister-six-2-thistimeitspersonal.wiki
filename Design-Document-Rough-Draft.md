@@ -1,6 +1,5 @@
 # Objects:
-## DnDCampaign (custom)
-[DnDCampaign](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/DnDCampaign-(Custom-Object))
+## [DnDCampaign (Custom) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/DnDCampaign-(Custom-Object))
 
 ## Campaign (standard)
 -
