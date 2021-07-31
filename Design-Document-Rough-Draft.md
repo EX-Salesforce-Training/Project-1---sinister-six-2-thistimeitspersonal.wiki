@@ -27,27 +27,45 @@ for when players meet in person, must all be within the same region
 - Online
 associated with the Online record type
 >Identifier
+
 >Campaign
+
 >Dungeon Master
+
 >Region
+
 >Party
+
 >General Notes
+
 >Summary
+
 >Next Session
+
 >Status
+
 >URL
 
 - In-Person
 associated with the In-Person record type
 >Identifier
+
 >Campaign
+
 >Dungeon Master
+
 >Region
+
 >Party
+
 >General Notes
+
 >Summary
+
 >Next Session
+
 >Status
+
 >Address
 
 
