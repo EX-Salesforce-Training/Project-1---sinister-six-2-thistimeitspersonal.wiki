@@ -77,11 +77,11 @@ A summary of the current situation or rundown of the previous session to refresh
 The next scheduled session, often subject to change it is important to display this prominently
 
 - Status - Picklist
-1. New - recently created and awaiting final member assignments and the first session
-2. In Progress - for when games are being played, sessions are scheduled, and payments are being issued
-3. Idle - either payments haven't been issued or the next session hasn't been scheduled
-4. Canceled - payments went into default or all players quit
-5. Finished - the game was finished successfully and the party has moved on
+    1. New - recently created and awaiting final member assignments and the first session
+    2. In Progress - for when games are being played, sessions are scheduled, and payments are being issued
+    3. Idle - either payments haven't been issued or the next session hasn't been scheduled
+    4. Canceled - payments went into default or all players quit
+    5. Finished - the game was finished successfully and the party has moved on
 
 - URL - URL (255)
 for online record types only, the URL of the site where the players are meeting
