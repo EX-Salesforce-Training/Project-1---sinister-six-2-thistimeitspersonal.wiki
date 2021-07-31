@@ -14,5 +14,5 @@ The campaign will track the release of new modules, whether official releases or
 -
 
 
-### Related VisualForce Page
+### Related VisualForce Pages
 There is no related visualforce page for this object
