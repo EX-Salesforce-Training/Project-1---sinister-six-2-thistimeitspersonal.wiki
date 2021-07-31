@@ -1,4 +1,4 @@
-## Field List
+## Custom Field List
 - DnDCampaign Number - Auto Number, DnDCampaign-{0000}, start at 1
 - Campaign - Lookup Relationship, Campaign standard object
 - Dungeon Master - Lookup Relationship, User standard object
