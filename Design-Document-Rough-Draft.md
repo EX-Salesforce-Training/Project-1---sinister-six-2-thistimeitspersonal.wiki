@@ -1,14 +1,14 @@
 # Objects:
-## [DnDCampaign (Custom) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/DnDCampaign-(Custom-Object))
+### [DnDCampaign (Custom) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/DnDCampaign-(Custom-Object))
 
-## Campaign (standard)
+### Campaign (standard)
 -
 
-## User (standard)
+### User (standard)
 - Email - Email
 - Programming Languages - Picklist, Multi-select
 
-## Character (custom)
+### Character (custom)
 - Character Name - Text
 - Player - Lookup relationship, User standard object
 - Dead - Checkbox
@@ -23,7 +23,7 @@
 - Wisdom - Number (2,0)
 - General Notes - Text Area (255)
 
-## Session (custom)
+### Session (custom)
 - Session Name - text
 - DnDCampaign - Master-Detail relationship
 - Number - number (3,1)
@@ -31,12 +31,12 @@
 - Status - Picklist
 - Summary - Text Area (255)
 
-## Realm (custom)
+### Realm (custom)
 - Realm Name - Text
 - Dungeon King - Lookup Relationship, standard user object
 - Includes States - Picklist, multi-select
 
-## Region (custom)
+### Region (custom)
 - Region Name - Text
 - City, Text(40)
 - Dungeon Lord, Lookup relationship, User Standard Object
