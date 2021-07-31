@@ -14,7 +14,7 @@ The user object will be used both for employees and for customers, utilizing the
   * [Dungeon King](#dungeon-king)
     * [Dungeon Lord](#dungeon-lord)
       * [Dungeon Master](#dungeon-master)
-        * [Player](player)
+        * [Player](#player)
   * [High Mage](#high-mage)
     * [Black Mage (Developer)](#black-mage)
     * [White Mage (Administrator)](#white-mage)
