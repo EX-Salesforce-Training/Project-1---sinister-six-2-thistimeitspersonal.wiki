@@ -1,6 +1,5 @@
 ### Custom Field List
 - Programming Languages - Picklist, Multi-select
-- Available for new Games - Checkbox
 
 ### Purpose
 The user object will be used both for employees and for customers, utilizing the Role Hierarchy as shown below:
