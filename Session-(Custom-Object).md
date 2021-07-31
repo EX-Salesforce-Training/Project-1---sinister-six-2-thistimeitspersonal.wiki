@@ -10,7 +10,11 @@
 A record of current, past, or planned sessions. Sessions are the actual planned get together where the game is played. A campaign may consist of a single session or several hundred, sessions may be stopped before planned, or may be canceled
 
 ### Record Types
+No additional record types are needed
+
 ### Page Layouts
+The Default page layout is sufficient
+
 ### Structure
 * Session Name - text
   * sessions can be named simply "Campaign-Name #1" or have "Episodic names" depending on the preference of the DM and players
