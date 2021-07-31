@@ -3,7 +3,7 @@
 ### [User](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/User-(Standard-Object))
 ### [Lead](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Lead-(Standard-Object))
 ### [Contact](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Contact-(Standard-Object))
-# Custom Object:
+# Custom Objects:
 ### [DnDCampaign (Custom) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/DnDCampaign-(Custom-Object))
 ### [Character (custom)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Character-(Custom-Object))
 ### [Session (custom)](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Session-(Custom-Object))
