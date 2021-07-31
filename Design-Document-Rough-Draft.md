@@ -1,12 +1,26 @@
 # Objects:
 ### [DnDCampaign (Custom) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/DnDCampaign-(Custom-Object))
-
 ### [Campaign (standard) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Campaign-(Standard-Object))
 
-
 ### User (standard)
+### Custom Field List
 - Email - Email
 - Programming Languages - Picklist, Multi-select
+
+### Purpose
+The user object will be used both for employees and for customers, utilizing the Role Hierarchy as shown below:
+
+- Emperor
+-- Dungeon King
+--- Dungeon Lord
+---- Dungeon Master
+----- Player
+-- High Mage
+--- Black Mage (Developer)
+--- White Mage (Administrator)
+-- Tradesman
+--- Goldsmith (Accountant)
+--- GuildMaster (HR)
 
 ### Character (custom)
 - Character Name - Text
