@@ -52,39 +52,39 @@ associated with the In-Person record type
 
 
 ### Structure
-- DnDCampaign Number - Auto Number, DnDCampaign-{00000}, start at 1
-Standard record incrementing number, unique to identify the currently at play game
+* DnDCampaign Number - Auto Number, DnDCampaign-{00000}, start at 1
+  * Standard record incrementing number, unique to identify the currently at play game
 
-- Campaign - Lookup Relationship, Campaign standard object
-Lookup relationship to the Standard Campaign Object, every new story module launched is turned into a campaign which have various prices and products associated with it
+* Campaign - Lookup Relationship, Campaign standard object
+  * Lookup relationship to the Standard Campaign Object, every new story module launched is turned into a campaign which have various prices and products associated with it
 
-- Dungeon Master - Lookup Relationship, User standard object
-The Dungeon Master is the one who runs the game, he or she controls every aspect of the setting and plot outside of the player-characters control including other non-player characters. When a Dungeon master is assigned to a game they have control over who can be added or removed from the game at any point in time. 
+* Dungeon Master - Lookup Relationship, User standard object
+  * The Dungeon Master is the one who runs the game, he or she controls every aspect of the setting and plot outside of the player-characters control including other non-player characters. When a Dungeon master is assigned to a game they have control over who can be added or removed from the game at any point in time. 
 
-- Region - Lookup Relationship, Region custom object
-The region is the part of the country where the game is played, usually a portion of or an entire state
+* Region - Lookup Relationship, Region custom object
+  * The region is the part of the country where the game is played, usually a portion of or an entire state
 
-- Party - Lookup Relationship, Party custom object
-The part is the group of player-characters (PCs) that are actually in the game, a single party may have many PCs, furthermore a Party can play through multiple campaigns
+* Party - Lookup Relationship, Party custom object
+  * The part is the group of player-characters (PCs) that are actually in the game, a single party may have many PCs, furthermore a Party can play through multiple campaigns
 
-- General Notes - Text Area (255)
-Notes about the campaign that may be relevant, important points that may need to be either retained to easy reference
+* General Notes - Text Area (255)
+  * Notes about the campaign that may be relevant, important points that may need to be either retained to easy reference
 
-- Summary - Text Area (255)
-A summary of the current situation or rundown of the previous session to refresh the DMs and Players memory
+* Summary - Text Area (255)
+  * A summary of the current situation or rundown of the previous session to refresh the DMs and Players memory
 
-- Next Session - Date/Time
-The next scheduled session, often subject to change it is important to display this prominently
+* Next Session - Date/Time
+  * The next scheduled session, often subject to change it is important to display this prominently
 
-- Status - Picklist
+* Status - Picklist
     1. New - recently created and awaiting final member assignments and the first session
     2. In Progress - for when games are being played, sessions are scheduled, and payments are being issued
     3. Idle - either payments haven't been issued or the next session hasn't been scheduled
     4. Canceled - payments went into default or all players quit
     5. Finished - the game was finished successfully and the party has moved on
 
-- URL - URL (255)
-for online record types only, the URL of the site where the players are meeting
+* URL - URL (255)
+  * for online record types only, the URL of the site where the players are meeting
 
-- Address - Text (40)
-for in-person record types only, the Address of the location where the players are meetings
+* Address - Text (40)
+  * for in-person record types only, the Address of the location where the players are meetings
