@@ -24,7 +24,7 @@ The Default page layout is sufficient
 * Includes States - Picklist, multi-select
   * The [states]() which make up the realm
 
-### Related VisualForce Page
+### Related VisualForce Pages
 There is no related visualforce page for this object
 
 
