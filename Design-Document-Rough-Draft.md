@@ -1,8 +1,8 @@
 # Objects:
 ### [DnDCampaign (Custom) ](/EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/DnDCampaign-(Custom-Object))
 
-### Campaign (standard)
--
+### [Campaign (standard) ](EX-Salesforce-Training/Project-1---sinister-six-2-thistimeitspersonal/wiki/Campaign-(Standard-Object))
+
 
 ### User (standard)
 - Email - Email
