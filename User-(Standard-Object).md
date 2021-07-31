@@ -88,3 +88,7 @@ Collecting payments and issuing bill reminders
 
 ### GuildMaster
 #### Recruiter
+
+
+### Related VisualForce Page
+There is no related visualforce page for this object
