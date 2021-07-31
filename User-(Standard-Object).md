@@ -22,6 +22,7 @@ The user object will be used both for employees and for customers, utilizing the
 
 ### Dungeon King
 #### Director of Operations for A realm
+The Dungeon King will be responsible for creating campaigns
 
 ### Dungeon Lord
 #### Regional Manager
