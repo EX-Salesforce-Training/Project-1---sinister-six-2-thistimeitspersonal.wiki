@@ -1,5 +1,6 @@
 ## Custom Field List
 - DnDCampaign Number - Auto Number, DnDCampaign-{0000}, start at 1
+- Campaign Name - text (80)
 - Campaign - Lookup Relationship, Campaign standard object
 - Dungeon Master - Lookup Relationship, User standard object
 - Region - Lookup Relationship, Region custom object
@@ -54,6 +55,9 @@ associated with the In-Person record type
 ### Structure
 * DnDCampaign Number - Auto Number, DnDCampaign-{00000}, start at 1
   * Standard record incrementing number, unique to identify the currently at play game
+
+* Campaign Name - text (80)
+  * name of the campaign as the players refer to it, a semi-unique way for the players to feel at home
 
 * Campaign - Lookup Relationship, Campaign standard object
   * Lookup relationship to the Standard Campaign Object, every new story module launched is turned into a campaign which have various prices and products associated with it
